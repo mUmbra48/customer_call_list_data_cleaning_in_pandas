@@ -4,7 +4,7 @@ A Jupyter notebook that cleans a messy customer call list with pandas and produc
 
 ## Files
 
-- `Data Cleaning in Pandas.ipynb` - the notebook, with short notes explaining the less obvious code
+- `customer_call_list_data_cleaning_in_pandas.ipynb` - the notebook, with short notes explaining the less obvious code
 - `Customer Call List.xlsx` - the raw dataset (21 rows, includes a duplicate row and inconsistent formatting)
 
 ## What the notebook does
