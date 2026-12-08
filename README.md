@@ -1,4 +1,4 @@
-# Pandas 101 - Data Cleaning
+# Data Cleaning in Pandas
 
 A Jupyter notebook that cleans a messy customer call list with pandas and produces a list of customers who can be called.
 
